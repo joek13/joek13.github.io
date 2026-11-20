@@ -1,6 +1,5 @@
 ---
 layout: default
-breadcrumbs: false
 title: Miscellany
 description: Unorganized links and content.
 ---

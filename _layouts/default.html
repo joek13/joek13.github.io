@@ -21,11 +21,6 @@
 
 <body>
     {%include header.html %}
-    {% unless page.breadcrumbs == false %}
-    <nav>
-        {% include breadcrumbs.html %}
-    </nav>
-    {% endunless %}
     <main>
         {{ content }}
     </main>
