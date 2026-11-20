@@ -13,6 +13,7 @@ description: Unorganized links and content.
 
 ## Fun
 
+- [Coffee shops](/coffee-shops) &ndash; my favorite coffee shops, organized by city
 - [Moodboard](/mood) (warning: lots of big images)
 - The infamous [beverage alignment chart](/bev.png)
 - [metroguesser.nyc](https://metroguesser.nyc) &ndash; daily NYC subway guessing game
