@@ -23,7 +23,7 @@ If you like these things too, you will probably enjoy the shops on this list.
 
 **SEY Coffee (Brooklyn)** &ndash; The standard for specialty coffee roasting in NYC, in my opinion. They have a cafe in Bushwick, but you can also find their beans at Villager in Prospect Heights.
 
-**St. Kilda (Manhattan)** &ndash; Limited experience with this place, but I got a really fun peach co-ferment from them. (Update: I regret to report that I got a really terrible pour-over here. A friend of mine reported a similar experience. So while the beans are still good, I will personally not be ordering drinks.)
+**St. Kilda (Manhattan)** &ndash; Limited experience with this place, but I got a really fun peach co-ferment from them. (Update: I regret to inform you that I got a really terrible pour-over here. A friend of mine reported a similar experience. So while the beans are still good, I will personally not be ordering drinks.)
 
 **🏆 Loveless Coffees (Brooklyn)** &ndash; Adorable cafe space in Bushwick. Haven't tried a ton from them, but I'm excited to drink more.
 
