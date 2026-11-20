@@ -22,7 +22,7 @@ body {
     color: $color-fg;
     max-width: 42em;
     margin: 0 auto;
-    padding: 1em 1em 0;
+    padding: 1em 1em 2em;
 }
 
 // headings: same face as body, modest sizes, tight spacing
@@ -106,37 +106,7 @@ main > h1:first-child {
     font-style: italic;
 }
 
-// footer: a quiet rule with a lambda in the middle
-
-footer {
-    margin: 2.5em 0 1em;
-
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        text-align: center;
-        color: $color-muted;
-    }
-
-    td {
-        padding: 0;
-    }
-
-    td:first-child, td:last-child {
-        width: 47%;
-    }
-
-    td p {
-        margin: 0;
-        font-weight: bold;
-    }
-
-    td hr {
-        margin: 0;
-    }
-}
-
-// content tables (not the footer)
+// content tables
 
 main table {
     border-collapse: collapse;
