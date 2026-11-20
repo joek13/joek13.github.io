@@ -15,5 +15,6 @@ description: Unorganized links and content.
 
 - [Moodboard](/mood) (warning: lots of big images)
 - The infamous [beverage alignment chart](/bev.png)
+- [metroguesser.nyc](https://metroguesser.nyc) &ndash; daily NYC subway guessing game
 - [Fourier toy](https://www.kerrigan.dev/fourier-toy/) &ndash; draw parametric functions using swinging lines
 - Partial solutions to the [Advent of Code](https://adventofcode.com/): [2021 (Haskell+Python)](https://github.com/joek13/advent-of-code-2021/), [2022 (Haskell)](https://github.com/joek13/advent-of-code-2022/)
