@@ -29,6 +29,8 @@ If you like these things too, you will probably enjoy the shops on this list.
 
 **Suited (Manhattan)** &ndash; It's often busy, and their cafe space is small, so I don't stick around and drink coffee here. But they do stock coffees from lots of really exciting roasting projects. I find something different and exciting every time I'm there.
 
+**Villager (Brooklyn)** &ndash; Wonderful little cafe space in Prospect Heights. They feature exciting stuff from some great roasters, both local (Sey/Loveless) and from elsewhere. I buy most of my beans here and am always satisfied.
+
 ## Oxford, UK
 
 **🏆 Brew** &ndash; It's just a room with an espresso machine in the corner. Last time I was there, the owner told me he only brewed single origins because they're hard to do correctly, and this kept his employees on their toes.
